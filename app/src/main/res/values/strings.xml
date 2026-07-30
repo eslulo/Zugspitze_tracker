@@ -1,3 +1,77 @@
 <resources>
-    <string name="app_name">Zugspitze-Tracker</string>
+    <string name="app_name">Zugspitze Tourenplan</string>
+
+    <string name="screen_title">Zugspitze über das Reintal</string>
+    <string name="chip_start">Start 05:30</string>
+    <string name="chip_summit">Gipfel ca. 15:30</string>
+    <string name="chip_ascent">ca. 2.240 hm</string>
+    <string name="chip_distance">ca. 21 km</string>
+    <string name="chip_duration">Gehzeit ca. 10 h</string>
+    <string name="profile_description">Höhenprofil der geplanten Route</string>
+
+    <string name="deadline_cutoff_title">Umkehr-Cut-off</string>
+    <string name="deadline_cutoff_text">13:00 · Knorrhütte</string>
+    <string name="deadline_cable_title">Letzte Seilbahn</string>
+    <string name="deadline_cable_text">17:30 · Gipfel nach Eibsee</string>
+
+    <string name="status_title">Zeitplan-Status</string>
+    <string name="status_no_actual">im Plan · noch keine Zeiten erfasst</string>
+    <string name="status_on_time">im Plan</string>
+    <string name="status_behind">+%1$d min hinter Plan</string>
+    <string name="status_ahead">-%1$d min Vorsprung</string>
+    <string name="status_reference">Basis: %1$s</string>
+    <string name="status_buffer">Puffer: %1$d min</string>
+    <string name="warning_knorr">Knorrhütte-Cut-off 13:00 gefährdet.</string>
+    <string name="warning_cable">Letzte Seilbahn 17:30 gefährdet.</string>
+
+    <string name="timeline_title">Checkpoints</string>
+    <string name="checkpoint_meta">%1$s · %2$s</string>
+    <string name="duration_start">Start</string>
+    <string name="duration_after">nach %1$d h %2$02d</string>
+    <string name="actual_time">Ist %1$s</string>
+    <string name="new_target_time">neu %1$s</string>
+    <string name="button_now">Jetzt</string>
+    <string name="button_edit_time">Zeit bearbeiten</string>
+    <string name="button_clear_time">Ist-Zeit löschen</string>
+    <string name="button_open_map">In Karte öffnen</string>
+    <string name="map_not_available">Keine Karten-App gefunden.</string>
+    <string name="cutoff_row_warning">Cut-off prüfen: Ziel oder Prognose liegt nach 13:00.</string>
+
+    <string name="time_picker_title">%1$s setzen</string>
+    <string name="time_picker_cancel">Abbrechen</string>
+    <string name="time_picker_confirm">Speichern</string>
+
+    <string name="return_title">Rückfahrt</string>
+    <string name="return_static">Seilbahn alle 30 min · 10 min Fahrt · letzte Fahrt 17:30</string>
+    <string name="return_boarding">Boarding-Prognose: %1$s</string>
+    <string name="return_plan_label">Plan</string>
+    <string name="return_connection_1615">Zahnradbahn 16:15</string>
+    <string name="return_connection_1715">Zahnradbahn 17:15</string>
+    <string name="return_connection_1815">Zahnradbahn 18:15</string>
+    <string name="return_condition_1615">Talfahrt bis 16:00</string>
+    <string name="return_condition_1715">Talfahrt bis 17:00</string>
+    <string name="return_condition_1815">Talfahrt nach 17:00</string>
+    <string name="return_missed">Letzte Seilbahn 17:30 verpasst!</string>
+
+    <string name="reset_button">Tourtag zurücksetzen</string>
+    <string name="reset_title">Alle Ist-Zeiten löschen?</string>
+    <string name="reset_text">Damit startest du mit einem leeren Zeitplan für einen neuen Tourtag.</string>
+    <string name="reset_cancel">Abbrechen</string>
+    <string name="reset_confirm">Löschen</string>
+
+    <string name="checkpoint_start">Start · Garmisch</string>
+    <string name="checkpoint_partnachklamm">Nördl. Eingang Partnachklamm</string>
+    <string name="checkpoint_bockhuette">Bockhütte</string>
+    <string name="checkpoint_reintalangerhuette">Reintalangerhütte</string>
+    <string name="checkpoint_knorrhuette">Knorrhütte</string>
+    <string name="checkpoint_zugspitzplatt">Zugspitzplatt</string>
+    <string name="checkpoint_summit">Gipfel · Zugspitze</string>
+
+    <string name="elevation_start">ca. 720 m</string>
+    <string name="elevation_partnachklamm">ca. 770 m</string>
+    <string name="elevation_bockhuette">ca. 1.052 m</string>
+    <string name="elevation_reintalangerhuette">ca. 1.370 m</string>
+    <string name="elevation_knorrhuette">ca. 2.052 m</string>
+    <string name="elevation_zugspitzplatt">ca. 2.600 m</string>
+    <string name="elevation_summit">2.962 m</string>
 </resources>
